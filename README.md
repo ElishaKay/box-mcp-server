@@ -14,6 +14,10 @@ and one of the following:
 - `BOX_JWT_CONFIG_PATH`
 - `BOX_JWT`
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/hmk-box-mcp-server).
+
 ## Auth
 
 ### JSON Web Token (JWT) Authorization (recommended)
